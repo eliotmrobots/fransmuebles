@@ -1,0 +1,162 @@
+/*main */
+.container-main {
+  .texto-principal {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    border-bottom: #2ca16c 2px solid;
+    
+  }
+}
+/* .texto-principal-imagen {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+ .texto-principal-imagen p {
+    flex: 3; /* El texto ocupa el espacio disponible 
+    max-width: 600px;  Limita el ancho máximo del texto 
+
+}
+
+.texto-principal-imagen img { 
+    flex: 1; /* La imagen ocupa un espacio proporcional 
+    max-width: 300px;  Limita el ancho máximo de la imagen 
+    height: auto;  Mantiene la proporción de la imagen 
+    border-radius: 10px;  Bordes redondeados para la imagen 
+} */
+
+.parrafo-imagen,
+.parrafo-imagen2,
+.parrafo-imagen3 {
+    display: grid;
+    grid-template-columns: repeat(4,1fr); 
+     align-items: center; 
+    padding: 30px;
+    gap: 20px;
+     filter: brightness(0.7); /* Ajusta el brillo de la imagen */
+}
+
+ .parrafo-imagen p,
+ .parrafo-imagen2 p,
+ .parrafo-imagen3 p {
+    /* max-width: 400px; */
+    /* text-align: left; */
+    /* border-radius: 10px; */
+   font-family: "Libre Baskerville", serif;
+    font-size: 18px;
+ font-weight: 400; /* Agregado peso de fuente */
+   line-height: 1.6; /* Agregado espaciado entre líneas */
+   color:#F5F5F5;
+ }
+ 
+
+
+.parrafo-imagen img {
+    background-color:#CBA135;
+    max-width: 50%;
+    height: auto;
+    border-radius: 100%;
+     border-right: 4px solid  #2C3E36;
+    justify-self: center; /* Centra la imagen en su columna */
+}
+.parrafo-imagen1 img.herramientas {
+   border-radius: 0;
+   background-color: transparent;
+   border: none;
+}
+.parrafo-imagen2 img {
+   background-color: #205a3f;
+    max-width: 55%;
+    height: auto;
+    border-radius: 100%;
+    justify-self: center; /* Centra la imagen en su columna */
+  border-left: 4px solid  #0e241a;
+}
+.parrafo-imagen3 img {
+   background-color: #6c665d;
+    max-width: 50%;
+    height: auto;
+    border-radius: 100%;
+    justify-self: center; /* Centra la imagen en su columna */
+  border-right: 4px solid  #2C3E36;
+}
+
+/* slider foto de trabajos realizados */
+.slider {
+  max-width: 100%;
+  padding: 40px 20px;
+  background-color: rgb(165, 89, 42);
+  text-align: center;
+   filter: brightness(0.7); /* Ajusta el brillo de la imagen */
+}
+
+.slider-container {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding: 20px 0;
+}
+
+.slider-container::-webkit-scrollbar {
+  height: 8px;
+}
+
+.slider-container::-webkit-scrollbar-thumb {
+  background-color: #ccc;
+  border-radius: 4px;
+}
+
+.slider-container img {
+  width: 300px;
+  height: auto;
+  border-radius: 12px;
+  flex-shrink: 0;
+  transition: transform 0.3s ease;
+   filter: brightness(0.7); /* Ajusta el brillo de la imagen */
+}
+
+.slider-container img:hover {
+  transform: scale(1.05);
+}
+/* servicios destacados */
+.servicios-destacados h3 {
+  display: flex;
+  justify-content: center;
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 24px;
+  color: #CBA135;
+}
+
+/* .servicios-lista {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 40px;
+} */
+
+ .servicio {
+   display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  background-color: #2C3E36;
+  padding: 20px;
+  width: 100%;
+  height: 100%;
+ 
+} 
+
+
+
+.servicio i {
+  font-size: 25px;
+  text-align: center;
+  color: #0077cc;
+}
+

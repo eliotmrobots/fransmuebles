@@ -1,0 +1,11 @@
+
+.trabajos {
+  display: flex;
+  text-align: center;
+  gap: 20px;
+}
+.productos {
+   display: grid;
+   grid-template-columns: repeat(3, 1fr);
+   gap: 20px;
+}

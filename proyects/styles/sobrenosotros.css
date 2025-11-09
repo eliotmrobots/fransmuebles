@@ -1,0 +1,15 @@
+.main-sobrenosotros {
+    text-align: center;
+    padding: 20px;
+
+   
+}
+.imagen-sobrenosotros {
+    width: 50%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+   border-radius: 100%;
+    box-shadow: 0 4px 8px #CBA135;
+   overflow: hidden;
+}

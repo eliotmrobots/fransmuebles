@@ -1,0 +1,36 @@
+
+/* reset general  */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+/* body  */
+body {
+    font-family: 'Montserrat', sans-serif;
+    background-color: #c56e0b;
+     background-image: url('../assets/imagenes/fmadera2.png'); 
+    color: #efe8e8;
+    line-height: 1.6;
+}
+/* enlances generales  */
+a {
+    color: #0077cc;
+    text-decoration: none;
+}
+/* titulos */
+h1, h2, h3, h4, h5, h6 {
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+/* listas */
+ul, ol {
+    list-style: none;
+    padding-left: 0;
+}
+/* imagenes */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
